@@ -23,7 +23,7 @@
     "typescript": "5.9.3"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@types/tinycolor2": "^1.4.6",
     "eslint": "^10.16.0",
     "eslint-config-next": "^16.4.6"
