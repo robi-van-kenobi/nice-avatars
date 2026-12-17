@@ -26,6 +26,6 @@
     "@playwright/test": "^1.66.0",
     "@types/tinycolor2": "^1.4.6",
     "eslint": "^10.17.0",
-    "eslint-config-next": "^16.5.1"
+    "eslint-config-next": "^16.5.2"
   }
 }
